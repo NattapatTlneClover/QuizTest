@@ -1,0 +1,22 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  width: 100vw;
+  height: 50vh;
+  padding: 20px;
+  gap: 20px;
+  box-sizing: border-box;
+}
+
+.chart-wrapper {
+  flex: 1; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+canvas {
+  height: 100% !important;
+  width: 100% !important;
+}

@@ -1,0 +1,39 @@
+<h3>Array1</h3>
+<table border="1" style="border-collapse: collapse; text-align: center; margin-bottom: 16px;">
+    <tr>
+        <th>dataA</th>
+        <th>dataB</th>
+    </tr>
+    <tr *ngFor="let row of array1">
+        <td>{{ row.dataA }}</td>
+        <td>{{ row.dataB }}</td>
+    </tr>
+</table>
+
+<h3>Array2</h3>
+<table border="1" style="border-collapse: collapse; text-align: center; margin-bottom: 16px;">
+    <tr>
+        <th>dataA</th>
+        <th>dataC</th>
+    </tr>
+    <tr *ngFor="let row of array2">
+        <td>{{ row.dataA }}</td>
+        <td>{{ row.dataC }}</td>
+    </tr>
+</table>
+
+<hr />
+
+<h3>Output</h3>
+<table border="1" style="border-collapse: collapse; text-align: center;">
+    <tr>
+        <th>dataA</th>
+        <th>dataB</th>
+        <th>dataC</th>
+    </tr>
+    <tr *ngFor="let row of mergedOutput">
+        <td>{{ row.dataA }}</td>
+        <td>{{ row.dataB }}</td>
+        <td>{{ row.dataC }}</td>
+    </tr>
+</table>

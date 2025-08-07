@@ -1,0 +1,15 @@
+<div style="display: flex; align-items: center; gap: 12px;">
+    <p style="margin: 0;">Number of Star</p>
+    <form [formGroup]="numberForm" (ngSubmit)="onSubmit()" style="display: flex; gap: 8px; align-items: center;">
+        <input type="number" formControlName="numberInput" placeholder="ใส่ตัวเลข"
+            style="padding: 8px; border: 1px solid #ccc; border-radius: 4px;" />
+        <button type="submit"
+            style="padding: 8px 16px; background-color: #007bff; color: white; border: none; border-radius: 4px;">
+            Submit
+        </button>
+    </form>
+</div>
+
+<div *ngFor="let line of stars">
+    {{ line }}
+</div>
